@@ -6,6 +6,7 @@ import { claudeCodeCmd, installCmd, installPowerShell, links } from './config';
 import { useRelease } from './useRelease';
 import CopyBox from './components/CopyBox.vue';
 import Shot from './components/Shot.vue';
+import Lightbox from './components/Lightbox.vue';
 
 const { version, url } = useRelease();
 const downloadLabel = computed(() => (version.value ? t.value.hero.downloadVersion.replace('{v}', version.value) : t.value.hero.download));
@@ -200,5 +201,6 @@ const setLocale = (l: Locale) => (locale.value = l);
         </nav>
       </div>
     </footer>
+    <Lightbox />
   </div>
 </template>
